@@ -1,0 +1,38 @@
+body {
+  background: #111;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  padding: 15px;
+}
+
+header input, select {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 6px;
+  border: none;
+}
+
+.paper {
+  background: #f4ecd8;
+  color: #222;
+  font-family: 'Merriweather', serif;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 15px auto;
+  width: 90%;
+  min-height: 200px;
+  white-space: pre-line;
+  border-left: 5px solid #c8a96a;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  background: #ffb300;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover { opacity: 0.8; }
